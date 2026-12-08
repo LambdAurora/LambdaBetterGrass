@@ -275,6 +275,13 @@ The first release of LambdaBetterGrass!
 
 - Added missing 26.3-related blocks with the better snow system.
 
+## 2.10.0
+
+- Updated to Minecraft 26.4.
+  - Added new relevant blocks to the better snow system.
+- Updated [SpruceUI].
+- Updated [Yumi Minecraft Libraries: Foundation].
+
 [SpruceUI]: https://github.com/LambdAurora/SpruceUI
 [Yumi Minecraft Libraries: Foundation]: https://github.com/YumiProject/yumi-minecraft-foundation-library "Yumi Minecraft Foundation Library page"
 [Connected Block Textures]: https://www.curseforge.com/minecraft/mc-mods/connected-block-textures "Connected Block Textures CurseForge page"

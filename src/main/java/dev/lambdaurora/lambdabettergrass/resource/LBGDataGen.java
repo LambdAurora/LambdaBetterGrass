@@ -138,7 +138,8 @@ public final class LBGDataGen implements DataGeneratorEntrypoint {
 									|| block instanceof ChestBlock
 									|| block instanceof FenceBlock
 									|| block instanceof ShelfBlock
-									|| block instanceof WallBlock) {
+									|| block instanceof WallBlock
+									|| block instanceof AbstractCrystalClusterBlock) {
 								context.addEmptyLayerData(id);
 								context.addWaterloggedSimpleLayerState(id);
 							}

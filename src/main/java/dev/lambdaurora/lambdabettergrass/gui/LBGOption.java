@@ -14,20 +14,17 @@ import com.mojang.serialization.Codec;
 import dev.lambdaurora.lambdabettergrass.LambdaBetterGrass;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.OptionInstance;
-import net.minecraft.client.Options;
-import net.minecraft.client.gui.components.AbstractWidget;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 
 import java.util.Optional;
-import java.util.function.Function;
 
 /**
  * A dummy option to add a button leading to LambdaBetterGrass' settings.
  *
  * @author LambdAurora
- * @version 2.0.0
+ * @version 2.10.0
  * @since 1.1.2
  */
 public final class LBGOption {
@@ -46,16 +43,15 @@ public final class LBGOption {
 
 	private record DummyValueSet(Screen parent) implements OptionInstance.ValueSet<Unit> {
 		@Override
-		public Function<OptionInstance<Unit>, AbstractWidget> createButton(
-				OptionInstance.TooltipSupplier<Unit> tooltipSupplier, Options options,
-				int x, int y, int width, OptionInstance.ValueUpdateListener<? super Unit> onValueChanged
-		) {
-			return option -> Button.builder(
-							Component.translatable(KEY), btn -> Minecraft.getInstance().setScreenAndShow(new SettingsScreen(this.parent))
-					)
-					.pos(x, y)
-					.size(width, 20)
-					.build();
+		public OptionInstance.ButtonFactory<Unit> buttonFactory() {
+			return (_, _, _, x, y, width, _) ->
+					Button.builder(
+									Component.translatable(KEY),
+									_ -> Minecraft.getInstance().setScreenAndShow(new SettingsScreen(this.parent))
+							)
+							.pos(x, y)
+							.size(width, 20)
+							.build();
 		}
 
 		@Override
