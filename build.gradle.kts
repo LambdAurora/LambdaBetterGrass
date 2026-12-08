@@ -214,7 +214,7 @@ val README = ModUtils.parseReadme(
 )
 val CHANGELOG_CONTENT = ModUtils.fetchChangelog(project, VERSION)
 
-val packageModrinth by tasks.registering(PackageModrinthTask::class) {
+val packageModrinthTask = tasks.register("packageModrinth", PackageModrinthTask::class) {
 	this.group = "publishing"
 	this.versionType.set(ModUtils.getVersionType(VERSION, mcVersion))
 	this.versionName.set("${project.name} $VERSION (${McVersionLookup.getVersionTag(mcVersion)})")

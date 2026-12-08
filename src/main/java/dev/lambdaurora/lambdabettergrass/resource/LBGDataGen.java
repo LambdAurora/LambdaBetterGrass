@@ -127,7 +127,8 @@ public final class LBGDataGen implements DataGeneratorEntrypoint {
 									|| block instanceof NetherFungusBlock
 									|| block instanceof MushroomBlock
 									|| block instanceof SaplingBlock
-									|| block instanceof TallGrassBlock) {
+									|| block instanceof TallGrassBlock
+									|| block instanceof ShelfMushroomBlock) {
 								context.addEmptyLayerData(id);
 								context.addSimpleLayerState(id, id.withPrefix("bettergrass/data/"));
 							} else if (block instanceof TrapDoorBlock) {
