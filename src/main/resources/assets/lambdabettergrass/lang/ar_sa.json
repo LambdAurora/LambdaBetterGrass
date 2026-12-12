@@ -1,0 +1,15 @@
+{
+	"lambdabettergrass": "LambdaBetterGrass",
+	"lambdabettergrass.menu.info.1": "يستخدم التعديل ملفات حزم الموارد لتحديد الكتل المتأثرة.",
+	"lambdabettergrass.menu.info.2": "هذا يعني أنه لتفعيل ميزة العشب/الثلج الأفضل أو تعطيلها على الكتل",
+	"lambdabettergrass.menu.info.3": "يجب تعديلها باستخدام حزم الموارد.",
+	"lambdabettergrass.menu.info.read_more": "اقرأ المزيد على: %s",
+	"lambdabettergrass.menu.sodium.tab": "%s",
+	"lambdabettergrass.menu.title": "إعدادات %s",
+	"lambdabettergrass.menu.title.info": "كيف يعمل التعديل؟",
+	"lambdabettergrass.option.better_snow": "ثلج أفضل",
+	"lambdabettergrass.option.mode": "عشب أفضل",
+	"lambdabettergrass.resourcepack.default": "%s - افتراضي",
+	"lambdabettergrass.tooltip.better_snow": "يفعّل ميزة الثلج الأفضل.\nعند تفعيلها قد تستخدم بعض الكتل شكلًا مكسوًا بالثلج و/أو تُضاف إليها طبقة ثلج عند وجود ثلج قريب.\nملاحظة: يعمل هذا أيضًا مع الكتل الأخرى الشبيهة بالثلج التي تحتوي على طبقات إذا كانت الملفات الصحيحة موجودة.",
+	"lambdabettergrass.tooltip.mode": "يفعّل ميزة العشب الأفضل.\n - %s يعطّل ميزة العشب الأفضل كليًا.\n - %s ينسخ النقش العلوي على كل جانب من كتلة العشب. يشبه خيار Fast في OptiFine.\n - %s يصل نقوش كتل العشب ببعضها مثل خيار Fancy في OptiFine.\n - %s يصل نقوش كتل العشب ببعضها ويُنعّم النقوش الجانبية لكتل العشب القريبة."
+}
